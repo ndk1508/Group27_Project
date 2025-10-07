@@ -1,0 +1,11 @@
+### Test GET Users
+GET http://localhost:3000/users
+
+### Test POST Users
+POST http://localhost:3000/users
+Content-Type: application/json
+
+{
+  "name": "Minh Hieu",
+  "email": "hieu@example.com"
+}
